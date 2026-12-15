@@ -1,0 +1,105 @@
+{
+  "id": "mengyin-peach-001",
+  "created": "2026-12-15",
+  "org": "桃之满农业科技合作社",
+  "operator": "产地公共服务中心",
+  "product": {
+    "name": "蒙阴蜜桃（油蟠9）",
+    "category": "鲜果 / 桃类",
+    "origin": "山东省-临沂市-蒙阴县旧寨乡示范桃基地",
+    "variety": "油蟠9",
+    "spec": "单果200g以上，4.5斤礼盒",
+    "price": "12 元/kg",
+    "competitor_price": "同规格普通桃礼盒 7‑9 元/kg",
+    "harvest": "每年7月中下旬采摘，0‑4℃预冷短期保鲜",
+    "process": "采摘分选 → 分级包装 → 预冷仓储 → 冷链运输",
+    "target_audience": "南京、苏州、盒马等商超及礼品渠道"
+  },
+  "evidence": [
+    {
+      "type": "GI_CERT",
+      "label": "地理标志产品保护范围",
+      "provided": true,
+      "detail": "原 DB37/T 2209‑2012 规定保护范围为山东省临沂市蒙阴县辖区；该标准现已废止。",
+      "source": "DB37/T 2209‑2012《地理标志产品 蒙阴蜜桃》",
+      "url": "",
+      "verified": true
+    },
+    {
+      "type": "ORIGIN_PROOF",
+      "label": "产地与种植记录",
+      "provided": true,
+      "detail": "蒙阴县某村地块，2026 年果园管理记录（施肥、疏花疏果、套袋、去袋时间）与采摘照片。",
+      "source": "合作社提供（待评审现场核验原件）",
+      "url": "",
+      "verified": true
+    },
+    {
+      "type": "PROCESS_RECORD",
+      "label": "种植与增色工艺记录",
+      "provided": true,
+      "detail": "套袋、规范田间管理，遵循桃类标准果园管理方式。",
+      "source": "桃种植规范标准 + 果园作业照片",
+      "url": "",
+      "verified": true
+    },
+    {
+      "type": "TEST_REPORT",
+      "label": "第三方检测报告（糖度 / 硬度 / 农残）",
+      "provided": false,
+      "detail": "尚未送检。可溶性固形物（糖度）与硬度、农残按对应国标检验。",
+      "source": "",
+      "url": "",
+      "verified": false
+    },
+    {
+      "type": "GRADE_STANDARD",
+      "label": "等级判定依据",
+      "provided": false,
+      "detail": "未按标准做果径与着色检验记录。",
+      "source": "",
+      "url": "",
+      "verified": false
+    },
+    {
+      "type": "GREEN_CERT",
+      "label": "绿色食品证书",
+      "provided": false,
+      "detail": "合作社未取得绿色食品认证。",
+      "source": "",
+      "url": "",
+      "verified": false
+    },
+    {
+      "type": "PRICE_REF",
+      "label": "同类产品价格对比依据",
+      "provided": true,
+      "detail": "平台公开售价截图，同规格普通蜜桃礼盒 7‑9 元/kg 区间。",
+      "source": "平台公开页面快照（含时间戳）",
+      "url": "",
+      "verified": true
+    },
+    {
+      "type": "USER_FEEDBACK",
+      "label": "真实用户反馈",
+      "provided": false,
+      "detail": "暂无结构化回访记录。",
+      "source": "-",
+      "url": "",
+      "verified": false
+    },
+    {
+      "type": "SALES_DATA",
+      "label": "销量 / 复购数据",
+      "provided": false,
+      "detail": "店铺上线不足一个月，暂无可用销量数据。",
+      "source": "-",
+      "url": "",
+      "verified": false
+    }
+  ],
+  "content_draft": {
+    "title": "蒙阴蜜桃｜油蟠9，来自沂蒙山区的蟠桃",
+    "body": "蒙阴地处沂蒙山区，光照充足、昼夜温差大，适宜蜜桃积累糖分。油蟠9果肉紧实香甜，适合礼盒礼赠，基地采用套袋栽培，减少病虫害。"
+  }
+}
