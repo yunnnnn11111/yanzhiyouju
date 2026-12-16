@@ -2,7 +2,7 @@ services:
   - type: web
     name: yanzhiyouju
     runtime: python
-    plan: free
+    plan: 0.5c-512mb
     buildCommand: python -m zipfile -e app-source.zip . && pip install -r requirements.txt
     startCommand: gunicorn cloud_app:application --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120 --access-logfile -
     healthCheckPath: /api/health
@@ -13,7 +13,7 @@ services:
         generateValue: true
       - key: APP_ENV
         value: production
-      # Render free instances use an ephemeral disk. Point SYNC_* at a private
+      # Local files are ephemeral without a persistent disk. Point SYNC_* at a private
       # GitHub repository to keep users and batches across restarts.
       - key: SYNC_REPO
         sync: false
